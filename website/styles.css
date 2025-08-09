@@ -1,0 +1,49 @@
+:root {
+  --primary: #5b8def;
+  --primary-600: #3a6ee8;
+}
+
+html, body {
+  scroll-behavior: smooth;
+}
+
+header nav {
+  margin-top: 0.75rem;
+}
+
+#hero {
+  padding: 3rem 0 2rem;
+}
+
+.hero-grid {
+  align-items: center;
+}
+
+.hero-graphic {
+  display: none;
+}
+
+.subtitle {
+  color: var(--muted, #6b7280);
+  max-width: 48ch;
+}
+
+.cta-row a[role="button"],
+.cta-row button {
+  margin-right: 0.5rem;
+}
+
+.cards article {
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px;
+}
+
+.site-footer {
+  margin: 3rem 0 2rem;
+}
+
+@media (min-width: 900px) {
+  .hero-graphic {
+    display: block;
+  }
+}
